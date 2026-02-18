@@ -1,0 +1,7 @@
+C:\TMP2\learningapp\bin\Publish\learningapp.exe
+C:\TMP2\learningapp\bin\Publish\appsettings.Development.json
+C:\TMP2\learningapp\bin\Publish\appsettings.json
+C:\TMP2\learningapp\bin\Publish\learningapp.dll
+C:\TMP2\learningapp\bin\Publish\learningapp.deps.json
+C:\TMP2\learningapp\bin\Publish\learningapp.runtimeconfig.json
+C:\TMP2\learningapp\bin\Publish\learningapp.pdb
